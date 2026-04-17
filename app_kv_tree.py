@@ -7,7 +7,7 @@ import os
 
 import streamlit as st
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers.models.auto import AutoModelForCausalLM, AutoTokenizer
 
 from kv_git_linear import cache_seq_len
 from kv_git_tree import TreeKVGit

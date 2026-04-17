@@ -11,6 +11,8 @@ $env:PIP_CACHE_DIR = "E:\hf_cache\pip"
 $env:TEMP = "E:\temp"
 $env:TMP = "E:\temp"
 $env:PYTHONIOENCODING = "utf-8"
+$env:HF_HUB_OFFLINE = "1"
+$env:TRANSFORMERS_OFFLINE = "1"
 $env:STREAMLIT_BROWSER_GATHER_USAGE_STATS = "false"
 $env:STREAMLIT_SERVER_FILE_WATCHER_TYPE = "none"
 # Reduces fragmentation OOM on some drivers (optional):

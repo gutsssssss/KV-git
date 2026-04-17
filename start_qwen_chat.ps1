@@ -7,6 +7,8 @@ $env:TRANSFORMERS_CACHE = "E:\hf_cache\huggingface\hub"
 $env:VLLM_MODEL = "Qwen/Qwen2.5-3B-Instruct"
 $env:QWEN_MAX_NEW_TOKENS = "64"
 $env:PYTHONIOENCODING = "utf-8"
+$env:HF_HUB_OFFLINE = "1"
+$env:TRANSFORMERS_OFFLINE = "1"
 
 $pythonExe = ".\.venv\Scripts\python.exe"
 if (-not (Test-Path $pythonExe)) {
