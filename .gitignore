@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+
+# Local caches / temp
+*.log
+*.tmp
+*.cache
+hf_cache/
+pip-cache/
+temp/
